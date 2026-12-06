@@ -33,7 +33,7 @@ PDF (scanned pages through Tesseract OCR) (DOCX, HTML, TXT, MD, CSV, TSV, JSON, 
 ## Files
 - `.ipynb` - the pipeline
 - `scjudgement1963.pdf` - used for case study (document)
-- `casestudy.md` - benchmarks+findings+list of what broke - REMOVED - WILL POLISH & UPDATE for future work
+- `casestudy.md` - benchmarks+findings+list of what broke - REMOVED - POLISH & UPDATE (future work ref)
 
 ## Scope on
 Indian legal documents, Eng only. Review aid, no legal advice...
